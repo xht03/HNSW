@@ -1,0 +1,30 @@
+{
+  "index_G": {
+    "name": "bigann_10M_Gorder_w5.repacked.bin",
+    "sha256": "47f4bb1892a73295f2148fe7632c2ae04e538de13cb0746ac91b5685028e79cd"
+  },
+  "index_I0": {
+    "name": "bigann_10M_M16_efc200_seed100.bin",
+    "sha256": "5846117e449cee45810d218a2356f3c9fb5ddc3cbe2399b1068738617b9958a5"
+  },
+  "query": {
+    "name": "query.10K.fvecs",
+    "sha256": "4e686785082f56916a6422b120ad4c54b4110701195c17fa582391156bcb32cc"
+  },
+  "seglayout": {
+    "name": "bigann_10M_Gorder_w5.seglayout",
+    "sha256": "85868afe546a9cc37ff8dee41444375097e751452619205306bdd82c93046174"
+  },
+  "n2o": {
+    "name": "bigann_10M_Gorder_w5.n2o.u32",
+    "sha256": "2c6aa0851ec502f2b84387590e4f439de3091da8f1d101302fcd2d0febb616ef"
+  },
+  "ref_dump": {
+    "name": "A.dump",
+    "sha256": "2d1d77f517dbb0354ae15750e44d366c08a26df8db44b386cae616cb82280f0b"
+  },
+  "order": {
+    "name": "order_phase10_H_orig.u32",
+    "sha256": "3abdf80822484e3aac785b3c81685d5dc647f4d89e6febaa79fbc189adca271e"
+  }
+}

@@ -1,0 +1,1 @@
+These locally modified hnswlib headers come from the phase 10 segmented runtime. The upstream license is included in LICENSE. The local headers implement segmented placement and split upper/lower search.
